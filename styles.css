@@ -77,7 +77,7 @@ body {
     transition: background-color ease-in-out 1s, color ease-in-out 1s;
 }
 
-.card button:hover {
+.card button:hover, .card button:focus-visible {
     background-color: #C4F82A;
     color: #141414;
     transition: background-color ease-in-out 0.4s, color ease-in-out 0.7s;
