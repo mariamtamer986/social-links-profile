@@ -31,7 +31,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Github Repo](https://github.com/mariamtamer986/social-links-profile)
-- Live Site URL: [Live site URL]()
+- Live Site URL: [Live site URL](https://mariamtamer986.github.io/social-links-profile/)
 
 ## My process
 
