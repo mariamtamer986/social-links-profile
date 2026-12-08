@@ -18,7 +18,7 @@ body {
     background-color: #1F1F1F;
     border-radius: 15px;
     width: 45%;
-    max-width: 400px;
+    max-width: 380px;
     min-width: 300px;
     padding-bottom: 24px;
     margin-top: auto;
@@ -74,4 +74,11 @@ body {
     border-radius: 10px;
     margin: 10px;
     padding: 0px;
+    transition: background-color ease-in-out 1s, color ease-in-out 1s;
+}
+
+.card button:hover {
+    background-color: #C4F82A;
+    color: #141414;
+    transition: background-color ease-in-out 0.4s, color ease-in-out 0.7s;
 }
